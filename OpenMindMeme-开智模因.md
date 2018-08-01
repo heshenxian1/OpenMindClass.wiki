@@ -10,6 +10,7 @@
 
 [![](https://raw.githubusercontent.com/heshenxian1/img/master/2018OpenMindMeme-0.png)](https://raw.githubusercontent.com/heshenxian1/img/master/2018OpenMindMeme-0.png)
 
+
 ### ChangeLog
 
 * 20180801 heshenxian1 created
